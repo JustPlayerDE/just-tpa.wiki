@@ -3,6 +3,8 @@ This is the current default configuration and language settings (english)
 You can use this to translate it to other languages.
 You can omit unchanged parts, they will be set to default values if missing.
 
+The Config file can be located at `plugins/JustTPA/config.yml` after the server loaded this plugin the first time.
+
 ```yaml
 check-for-updates: true
 messages:
